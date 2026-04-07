@@ -1,0 +1,8 @@
+# MyWeWrite 配置文件
+# 复制此文件为 config.yaml 并填入你的配置
+
+wechat:
+  appid: ""          # 微信公众号 AppID
+  secret: ""         # 微信公众号 AppSecret
+  author: ""         # 默认作者名
+
